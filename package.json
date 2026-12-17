@@ -2,7 +2,7 @@
   "name": "@keift/utils",
   "version": "1.0.13",
   "description": "Many useful tools.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "homepage": "https://github.com/keift/utils",
   "repository": "https://github.com/keift/utils",
   "scripts": {
