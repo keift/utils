@@ -16,28 +16,16 @@
   <img src="https://img.shields.io/npm/unpacked-size/@keift/utils?label=size&color=00bc7d"/>
 </div>
 
-## Contents
-
-- [About](#about)
-- [Features](#features)
-- [Installation](#installation)
-- [Documentation](#documentation)
-  - [Tree](#tree)
-  - [Import](#import)
-  - [Constructors](#constructors)
-  - [Constants](#constants)
-  - [Types](#types)
-
 ## About
 
 Many useful tools.
 
 ## Features
 
-- Colorful logs that include the time
-- [Tailwind CSS](https://tailwindcss.com/docs/colors)'s color palette in multiple formats
-- ANSI codes for colors in your terminals
-- Strict version of the Omit type
+- Colorful logs that include the time.
+- [Tailwind CSS](https://tailwindcss.com/docs/colors)'s color palette in multiple formats.
+- ANSI codes for colors in your terminals.
+- Strict version of the Omit type.
 
 ## Installation
 
